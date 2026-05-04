@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6","first test @reg","chromium","2026-04-28","passed","2026-04-28","","tags.spec.js","",""
+"","2","fifth test @smoke","chromium","2026-04-28","passed","2026-04-28","","tags.spec.js","",""
+"","2","second test @reg","chromium","2026-04-28","passed","2026-04-28","","tags.spec.js","",""
+"","2","fourth test @reg @smoke","chromium","2026-04-28","passed","2026-04-28","","tags.spec.js","",""
+"","3","third test @reg","chromium","2026-04-28","passed","2026-04-28","","tags.spec.js","",""
